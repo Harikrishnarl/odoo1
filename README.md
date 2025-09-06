@@ -1,34 +1,83 @@
-# 🌐 SynergySphere – Team Collaboration Platform (MVP)
+# EcoFinds - Sustainable Second-Hand Marketplace 🌍♻
 
-## 📖 Overview
-SynergySphere is a **team collaboration tool** that combines task management and communication into one platform.  
-It helps teams stay organized, aligned, and productive across **desktop and mobile**.
+EcoFinds is a sustainable marketplace platform where users can *buy and sell second-hand goods*.  
+It encourages conscious consumption by extending product lifecycles, reducing waste, and providing an affordable alternative to new items.  
 
----
-
-## ✨ Features
-- 🔑 User login & signup  
-- 📂 Create & manage projects  
-- 👥 Add team members  
-- ✅ Task management (To-Do, In Progress, Done)  
-- 📝 Threaded project discussions  
-- 🔔 Notifications for important updates  
-- 📱 Mobile-friendly design  
+This project was developed as part of a hackathon challenge, focusing on *user authentication, **product listings, and **basic marketplace features* for both desktop and mobile.
 
 ---
 
-## 🛠️ Tech Stack
-- **Frontend:** React.js / React Native  
-- **Backend:** Node.js / Python (API)  
-- **Database:** MongoDB / PostgreSQL  
+## 🚀 Vision
+To create a vibrant and trusted platform that makes sustainable shopping easy and engaging, becoming the go-to destination for conscious buyers and sellers.
 
 ---
 
-## 🚀 Getting Started
+## 🎯 Mission
+Develop a *user-friendly prototype* that connects buyers and sellers efficiently while promoting a *circular economy. The platform is designed to inspire **trust, community, and sustainable choices*.
+
+---
+
+## 🛠 Core Features
+- *Authentication & Profiles*
+  - Secure signup/login (email + password)  
+  - Create and edit user profiles  
+
+- *Product Listings*
+  - Add new items with title, category, description, price & image placeholder  
+  - Manage listings (CRUD – Create, Read, Update, Delete)  
+  - Product detail page with all item info  
+
+- *Product Browsing*
+  - Browse all available items with title, price, and image preview  
+  - Search listings by keyword  
+  - Filter listings by category  
+
+- *Shopping Features*
+  - Add items to *Cart*  
+  - View *previous purchases*  
+
+---
+
+## 📱 User Flow (Wireframe Overview)
+- *Login/Sign Up:* App logo, email, password, login/sign-up  
+- *Feed:* Product list with search + category filters  
+- *Add Product:* Form for title, description, price, category & image  
+- *My Listings:* Manage own products (edit/delete)  
+- *Product Details:* Full product info with image  
+- *Dashboard:* Editable profile fields  
+- *Cart & Purchases:* Track selected and past purchases  
+
+---
+
+## 🏗 Tech Stack
+- *Frontend:* React.js (TSX), Tailwind CSS  
+- *Backend:* Node.js + Express.js  
+- *Database:* MongoDB  
+- *Authentication:* JWT (JSON Web Token)  
+- *Deployment:* (to be added – Vercel / Render / Heroku)  
+
+---
+
+## ⚡ Getting Started
+### Prerequisites
+- Node.js & npm installed  
+- MongoDB (local or MongoDB Atlas)  
+
+### Installation
 ```bash
-# Clone repo
-git clone https://github.com/your-username/synergysphere.git
-cd synergysphere
+# Clone the repository
+git clone https://github.com/Harikrishnarl/ecofinds.git
+cd ecofinds
 
 # Install dependencies
-npm install   # or yarn install
+cd frontend && npm install
+cd ../backend && npm install
+
+##Run the Project
+# Start backend
+cd backend
+npm run dev
+
+# Start frontend (new terminal)
+cd frontend
+npm start
